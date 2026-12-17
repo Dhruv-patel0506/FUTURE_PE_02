@@ -1,0 +1,6 @@
+video/assets/
+video/out/
+video/node_modules/
+case_study/media/
+case_study/*.pdf
+__pycache__/

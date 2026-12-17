@@ -1,0 +1,14 @@
+{
+  "id": "reel2_educator",
+  "title": "Reel 2 — The expert behind the results",
+  "fps": 30,
+  "duration": 28,
+  "scenes": [
+    {"type":"hook","start":0,"dur":3.2,"kicker":"The Shvet Salon · Vadodara","text":"Who's behind\nthese *results?*","top":640,"size":128,"bg":["g1","g3","g4","g6","g8","g7","g11","g9","g12"]},
+    {"type":"founder","start":3.2,"dur":5.2,"kicker":"The expert behind the colour","name":"Shveta Bhabhor","role":"Former L'Oréal India<br>Technical Educator","footnote":"9+ years as a L'Oréal India Technical Educator · Worked in Sydney"},
+    {"type":"stats","start":8.4,"dur":7.2,"kicker":"Her track record","items":[{"value":18,"suffix":"+","label":"Years in beauty"},{"value":22,"suffix":"K+","label":"Students trained"},{"value":6,"suffix":"K+","label":"Happy clients"}],"footnote":"As stated on shvetsalon.com"},
+    {"type":"press","start":15.6,"dur":4.4,"text":"Featured in\n*PerfectU* E-Magazine","footnote":"Cover feature shown on shvetsalon.com"},
+    {"type":"flash","start":20.0,"dur":3.5,"imgs":["g4","g12","g7","g8","g11","g3"],"text":"Colour. Cuts. *Styling.*"},
+    {"type":"cta","start":23.5,"dur":4.5,"text":"Meet your\n*colourist.*","button":"Request a consult","url":"shvetsalon.com","address":"The Shvet Salon · Nizampura, Vadodara","footnote":"Credentials as stated on the salon's website · Ad concept by DS Conquest"}
+  ]
+}

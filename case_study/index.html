@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UGC Ad Content Pack — Case Study · The Shvet Salon</title>
+<meta name="claude:search" content="A client-ready case study of an AI-built UGC ad content pack for a Vadodara hair and bridal salon. It shows two finished vertical Reel videos, the strategy, 42 hooks, 7 scripts, copy-paste captions and a claims audit. Also called a marketing agency work sample or portfolio proof.">
+<style>
+@font-face{font-family:'PF';src:url('fonts/playfair-display-latin-700-normal.woff2');font-weight:700;font-style:normal}
+@font-face{font-family:'PF';src:url('fonts/playfair-display-latin-700-italic.woff2');font-weight:700;font-style:italic}
+@font-face{font-family:'MS';src:url('fonts/montserrat-latin-500-normal.woff2');font-weight:500}
+@font-face{font-family:'MS';src:url('fonts/montserrat-latin-600-normal.woff2');font-weight:600}
+@font-face{font-family:'MS';src:url('fonts/montserrat-latin-700-normal.woff2');font-weight:700}
+:root{--dark:#272322;--cream:#FFF8F3;--sand:#E8D2C3;--rose:#B76E79;--gold:#C9A45C;--blush:#F3C6C8;--mute:#5A5250}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--dark);font:500 16px/1.65 'MS',system-ui,sans-serif}
+h1,h2,h3{font-family:'PF',Georgia,serif;font-weight:700;line-height:1.15;margin:0}
+a{color:var(--rose)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 28px}
+header.cover{background:radial-gradient(ellipse at 70% 0%,#5a3a41 0%,#272322 62%);color:var(--cream);padding:84px 0 72px}
+.kick{font-weight:700;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold)}
+header.cover h1{font-size:clamp(38px,6vw,68px);margin:16px 0 18px}
+header.cover h1 em{color:var(--gold)}
+header.cover p.lead{max-width:640px;font-size:18px;color:#f3e6dc}
+.meta{display:flex;flex-wrap:wrap;gap:12px 34px;margin-top:34px;font-size:13px;color:#d8c6ba}
+.meta b{display:block;color:var(--gold);letter-spacing:.2em;text-transform:uppercase;font-size:11px;margin-bottom:2px}
+section{padding:64px 0;border-bottom:1px solid #eadbd0}
+section h2{font-size:clamp(28px,4vw,40px);margin-bottom:8px}
+.num{font-weight:700;font-size:12px;letter-spacing:.25em;color:var(--rose);text-transform:uppercase;margin-bottom:10px}
+.sub{color:var(--mute);max-width:720px;margin:0 0 28px}
+.grid{display:grid;gap:20px}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:760px){.g2,.g3,.g4{grid-template-columns:1fr}}
+.card{background:#fff;border:1px solid #eadbd0;border-radius:18px;padding:22px}
+.card h3{font-size:20px;margin-bottom:8px}
+.stat{font-family:'PF',serif;font-weight:700;font-size:44px;color:var(--rose);line-height:1}
+.pill{display:inline-block;background:var(--blush);color:#6b3a42;border-radius:99px;padding:3px 12px;font-size:12px;font-weight:700;letter-spacing:.06em;margin:0 6px 6px 0}
+.pill.g{background:#efe3c7;color:#6a5321}
+table{width:100%;border-collapse:collapse;font-size:14.5px;background:#fff;border:1px solid #eadbd0;border-radius:14px;overflow:hidden}
+th,td{text-align:left;padding:11px 14px;border-bottom:1px solid #f0e4da;vertical-align:top}
+th{background:#f7ece4;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+tr:last-child td{border-bottom:0}
+.reels{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px;align-items:start}
+@media(max-width:860px){.reels{grid-template-columns:1fr}}
+.reel{background:var(--dark);border-radius:22px;padding:14px;color:var(--cream)}
+.reel video{width:100%;aspect-ratio:9/16;background:#000;border-radius:14px;display:block}
+.reel .pp{display:none;width:100%;border-radius:14px}
+.reel h3{margin:16px 6px 6px;font-size:22px}
+.reel p{margin:0 6px 10px;color:#e9dcd1;font-size:14px}
+.reel .tags{margin:8px 6px 4px}
+.box{position:relative;background:#fff;border:1px dashed #d9bfae;border-radius:14px;padding:18px 18px 18px;font-size:14.5px;white-space:pre-wrap}
+.box+.box{margin-top:14px}
+.box .lab{display:block;font-weight:700;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--rose);margin-bottom:8px}
+button.copy{position:absolute;right:12px;top:10px;border:0;background:var(--rose);color:#fff;font:700 12px 'MS',sans-serif;padding:7px 14px;border-radius:99px;cursor:pointer}
+button.copy:hover{background:#9F5C66}
+.flow{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:10px 0 4px}
+.flow span{background:#fff;border:1px solid #eadbd0;border-radius:12px;padding:10px 14px;font-weight:700;font-size:13px}
+.flow i{color:var(--rose);font-style:normal;font-weight:700}
+.ok{color:#2f7a4d;font-weight:700}.warn{color:#a8661b;font-weight:700}.todo{color:var(--rose);font-weight:700}
+.callout{background:#fff;border-left:5px solid var(--gold);border-radius:10px;padding:16px 20px;margin:20px 0}
+.callout.rose{border-left-color:var(--rose)}
+ul.tight{margin:6px 0 0;padding-left:20px}ul.tight li{margin:4px 0}
+footer{padding:44px 0;color:var(--mute);font-size:13px}
+.blank{color:#b8a79c}
+@media print{
+  body{font-size:12.5px;background:#fff}
+  header.cover{padding:48px 0 40px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  section{padding:30px 0;page-break-inside:auto}
+  .card,table,.box,.reel{break-inside:avoid}
+  .reel video{display:none}.reel .pp{display:block}
+  button.copy{display:none}
+  .reel,th,.pill{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .g2{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  .g3{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+  .g4{grid-template-columns:repeat(4,minmax(0,1fr))!important}
+  .reels{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:16px}
+  .reel{padding:8px;border-radius:14px}
+  .reel .pp{max-height:118mm;object-fit:cover}
+  .reel h3{font-size:14px;margin:10px 4px 4px}.reel p{font-size:11px;margin:0 4px 6px}
+  .wrap{padding:0 6px}
+  .card{padding:12px}.card h3{font-size:15px}.stat{font-size:30px}
+  h2,h3,.num,.sub{break-after:avoid}
+  section{border-bottom:0}
+  #strategy,#system,#pack,#copy,#proof,#results,#next{break-before:auto}
+  section{break-inside:avoid}
+  footer{padding:6px 0;font-size:10px}
+  #copy{break-before:page;break-inside:auto}
+}
+</style>
+</head>
+<body>
+
+<header class="cover">
+ <div class="wrap">
+  <div class="kick">Work Case · UGC Ad Content Pack</div>
+  <h1>Real results,<br><em>turned into reel-ready ads</em><br>for The Shvet Salon</h1>
+  <p class="lead">An AI-assisted prompt system that produced 42 hooks, 7 UGC scripts and 2 finished vertical Reels for a Vadodara hair-colour and bridal salon, built from the salon's own real client results, with every claim traced to its source.</p>
+  <div class="meta">
+   <div><b>Client</b>The Shvet Salon · Nizampura, Vadodara</div>
+   <div><b>Prepared by</b>DS Conquest</div>
+   <div><b>Brief</b>Future Interns — AI-powered UGC ad content</div>
+   <div><b>Status</b>Portfolio / spec work · awaiting salon approval</div>
+   <div><b>Prepared</b>December 2026</div>
+  </div>
+ </div>
+</header>
+
+<section id="videos">
+ <div class="wrap">
+  <div class="num">01 · The deliverable</div>
+  <h2>Two finished Reels you can watch now</h2>
+  <p class="sub">1080 × 1920, H.264, built entirely from the real client photos and credentials published on shvetsalon.com. Text is burned in for sound-off viewing. Add licensed trending audio inside Instagram when posting.</p>
+  <div class="reels">
+   <div class="reel">
+    <video controls playsinline preload="metadata" poster="media/reel1_poster.jpg"><source src="media/reel1_real_shades.mp4" type="video/mp4"></video>
+    <img class="pp" src="media/reel1_poster.jpg" alt="Reel 1 poster frame">
+    <h3>Reel 1 · “Same salon. Different people. Different shades.”</h3>
+    <p>25 s · Cold audience · Myth-flip hook → 8 real results → “planned around you” → CTA</p>
+    <div class="tags"><span class="pill g">Angle A4 · Pinterest ≠ You</span><span class="pill g">Goal: consult requests</span></div>
+   </div>
+   <div class="reel">
+    <video controls playsinline preload="metadata" poster="media/reel2_poster.jpg"><source src="media/reel2_educator.mp4" type="video/mp4"></video>
+    <img class="pp" src="media/reel2_poster.jpg" alt="Reel 2 poster frame">
+    <h3>Reel 2 · “Who's behind these results?”</h3>
+    <p>28 s · Warm audience · Curiosity hook → founder credentials → counters → press feature → CTA</p>
+    <div class="tags"><span class="pill g">Angle A6 · Learn from the educator</span><span class="pill g">Goal: trust + consults</span></div>
+   </div>
+  </div>
+  <div class="callout"><b>Why these two?</b> Reel 1 sells <i>the work</i> (proof you can see); Reel 2 sells <i>the person</i> (proof you can trust). Together they cover the two things a first-time colour client needs before booking: “does it look good?” and “who's doing my hair?”</div>
+ </div>
+</section>
+
+<section id="client">
+ <div class="wrap">
+  <div class="num">02 · The client</div>
+  <h2>The Shvet Salon, Vadodara</h2>
+  <p class="sub">Hair-colour-led salon with styling, bridal &amp; occasion makeup, men's grooming and a training academy. All facts below are from the salon's public website.</p>
+  <div class="grid g4">
+   <div class="card"><div class="stat">18+</div>years in beauty (founder)</div>
+   <div class="card"><div class="stat">22K+</div>students trained</div>
+   <div class="card"><div class="stat">6K+</div>“happy clients” (site claim)</div>
+   <div class="card"><div class="stat">9+</div>yrs L'Oréal India Technical Educator</div>
+  </div>
+  <p class="sub" style="margin-top:20px">Founder: <b>Shveta Bhabhor</b>, former L'Oréal India Technical Educator. Services: hair coloration (custom colour, highlights, grey coverage, shade guidance), styling, bridal &amp; occasion hair + makeup, men's hair &amp; beard, smoothening/waxing/care, and the Shvet Academy. Booking: online appointment-request form, slots 10 AM–8 PM.</p>
+ </div>
+</section>
+
+<section id="problem">
+ <div class="wrap">
+  <div class="num">03 · The problem the ads solve</div>
+  <h2>Great work, but no scroll-stopping way to show it</h2>
+  <div class="grid g3">
+   <div class="card"><h3>Audience fear</h3>Colour that turns orange, damage, and “will this shade even suit me?” keep people from booking a colour appointment.</div>
+   <div class="card"><h3>Trust gap</h3>A first-time client can't tell a great colourist from an average one. The salon's strongest proof, the founder's L'Oréal education career, sits lower on the page.</div>
+   <div class="card"><h3>Content gap</h3>The site has a results gallery but no short-form video ads, no hooks to test, and no clear conversion path built into content.</div>
+  </div>
+  <h3 style="margin-top:30px;font-size:22px">What the site audit found</h3>
+  <table style="margin-top:12px">
+   <tr><th style="width:26%">Area</th><th>Finding</th><th style="width:22%">Impact on the ads</th></tr>
+   <tr><td>Proof</td><td>12 real client results with the salon's own shade names, plus the PerfectU feature and founder credentials.</td><td class="ok">Used as the creative backbone</td></tr>
+   <tr><td>Pricing &amp; offers</td><td>None published.</td><td class="warn">No price or discount claims in any ad</td></tr>
+   <tr><td>Client reviews</td><td>None on site.</td><td class="warn">Collected via a real-client interview kit instead of invented quotes</td></tr>
+   <tr><td>Bridal / men's proof</td><td>The bridal image looks like a styled or stock photo, not client work; no real bridal or men's before/afters found.</td><td class="warn">Bridal &amp; men's scripts written, but held back from video until real footage exists</td></tr>
+   <tr><td>Consistency</td><td>Name shown as both “The Shvet Salon” and “The Shweta Salon &amp; Academy”; US-style phone placeholder in booking form.</td><td class="todo">Flagged to the owner</td></tr>
+  </table>
+ </div>
+</section>
+
+<section id="strategy">
+ <div class="wrap">
+  <div class="num">04 · Strategy</div>
+  <h2>7 angles, one idea per ad</h2>
+  <p class="sub">Each angle targets one person, one pain and one promise, mapped to a funnel stage and an ad framework.</p>
+  <table>
+   <tr><th>#</th><th>Angle</th><th>Audience</th><th>Framework</th><th>Stage</th></tr>
+   <tr><td>A1</td><td>“Planned Wrong” — why colour turns orange</td><td>Women 22–38 with a bad colour past</td><td>Problem → Agitate → Solution</td><td>Cold</td></tr>
+   <tr><td>A2</td><td>“Not a Helmet” — natural grey coverage</td><td>30–50, grey coverage</td><td>Myth-buster</td><td>Cold→Warm</td></tr>
+   <tr><td>A3</td><td>“Ask Before You Book” — bridal checklist</td><td>Brides &amp; wedding circle</td><td>Education / checklist</td><td>Warm</td></tr>
+   <tr><td><b>A4</b></td><td><b>“Pinterest ≠ You” — shade that suits you</b> → <span class="pill">Reel 1</span></td><td>Colour-curious 20–35</td><td>Myth-flip + proof montage</td><td>Cold</td></tr>
+   <tr><td>A5</td><td>“One Chair, One Fix” — men's beard &amp; hair</td><td>Men 22–40</td><td>Callout → Solution</td><td>Cold</td></tr>
+   <tr><td><b>A6</b></td><td><b>“Learn from the Educator” — authority</b> → <span class="pill">Reel 2</span></td><td>Trust-seeking clients &amp; aspiring stylists</td><td>Authority stack</td><td>Warm</td></tr>
+   <tr><td>A7</td><td>“Stop Saving Inspo” — booking nudge</td><td>Site visitors, retargeting</td><td>Offer-led, no discount</td><td>Hot</td></tr>
+  </table>
+ </div>
+</section>
+
+<section id="system">
+ <div class="wrap">
+  <div class="num">05 · How it was made</div>
+  <h2>A reusable prompt system, not a one-off</h2>
+  <p class="sub">The same six prompts work for any brand: swap the brand brief and rerun.</p>
+  <div class="flow"><span>Brand brief</span><i>→</i><span>01 Strategy</span><i>→</i><span>02 Hooks</span><i>→</i><span>03 Scripts</span><i>→</i><span>04 Platform</span><i>→</i><span>05 CTA + Caption</span><i>→</i><span>06 QA</span></div>
+  <div class="grid g3" style="margin-top:22px">
+   <div class="card"><h3>Authentic, not salesy</h3>Spoken-word rules: no brochure language, hook in 3 seconds, one idea and one CTA per ad.</div>
+   <div class="card"><h3>Truth-first</h3>A facts ledger lists every claim with its source. Unknowns (prices, reviews) are listed as “needed”, never invented.</div>
+   <div class="card"><h3>Video from real assets</h3>An open renderer turns a JSON scene spec plus the salon's own photos into a finished Reel. Edit the text, rerun, and get a new cut in about two minutes.</div>
+  </div>
+ </div>
+</section>
+
+<section id="pack">
+ <div class="wrap">
+  <div class="num">06 · The full pack</div>
+  <h2>What's included</h2>
+  <table>
+   <tr><th style="width:30%">Item</th><th>Detail</th><th style="width:16%">Status</th></tr>
+   <tr><td>Finished Reels</td><td>2 videos (25 s and 28 s), portfolio and salon-ready versions</td><td class="ok">Done</td></tr>
+   <tr><td>Hooks</td><td>42 hooks across 10 archetypes, with overlay text, opening visual and A/B test picks</td><td class="ok">Done</td></tr>
+   <tr><td>UGC scripts</td><td>7 scripts (15–30 s): timed visual / spoken line / overlay tables, shot lists and no-salon fallbacks</td><td class="ok">Done</td></tr>
+   <tr><td>Platform versions</td><td>Instagram Reel, Meta ad (safe zones, button CTA), YouTube Short</td><td class="ok">Done</td></tr>
+   <tr><td>CTAs &amp; captions</td><td>CTA bank by funnel stage, captions for every script, hashtags, pinned comment, DM openers</td><td class="ok">Done</td></tr>
+   <tr><td>QA &amp; compliance audit</td><td>Claim-by-claim check against the facts ledger; word counts verified</td><td class="ok">Done</td></tr>
+   <tr><td>Real-client UGC kit</td><td>6 interview questions, consent line and a fill-in script for genuine testimonials</td><td class="ok">Ready to use</td></tr>
+   <tr><td>Bridal, men's &amp; academy videos</td><td>Scripts ready; need the salon's real footage</td><td class="todo">Needs assets</td></tr>
+  </table>
+ </div>
+</section>
+
+<section id="copy">
+ <div class="wrap">
+  <div class="num">07 · Copy &amp; paste</div>
+  <h2>Ready-to-post captions</h2>
+  <p class="sub">Salon-voice captions for @theshvetsalon, plus a portfolio caption for DS Conquest. Click Copy.</p>
+
+  <div class="box"><span class="lab">Reel 1 · salon caption</span><button class="copy">Copy</button>That Pinterest shade won't look the same on you. 🤍
+
+Same salon, different people, different shades. Every colour is planned around your hair type, face shape and skin tone.
+
+Consult first. Colour second.
+
+📍 The Shvet Salon, Nizampura, Vadodara
+📲 Request your consult: shvetsalon.com
+
+#TheShvetSalon #VadodaraSalon #HairColourVadodara #Balayage #Bronde #HairColourConsultation #VadodaraHair</div>
+
+  <div class="box"><span class="lab">Reel 2 · salon caption</span><button class="copy">Copy</button>Who's behind these results? 👀
+
+Meet Shveta Bhabhor, former L'Oréal India Technical Educator, with 18+ years in beauty, 22K+ students trained and 6K+ happy clients.
+
+Come for the colour. Stay for the consult.
+
+📍 The Shvet Salon, Nizampura, Vadodara
+📲 Request a consult: shvetsalon.com
+
+#TheShvetSalon #VadodaraSalon #HairColourExpert #LOrealProfessionnel #VadodaraHair #HairColourConsultation</div>
+
+  <div class="box"><span class="lab">Pinned comment (both reels)</span><button class="copy">Copy</button>📍 Siddharth Crest, opposite Reliance Digital, Nizampura, Vadodara · Request an appointment: shvetsalon.com</div>
+
+  <div class="box"><span class="lab">Reply to “Price?”</span><button class="copy">Copy</button>Pricing depends on your hair length and the service. Request a consult at shvetsalon.com and the team will guide you 🤍</div>
+
+  <div class="box"><span class="lab">Portfolio caption · DS Conquest (Reel 1)</span><button class="copy">Copy</button>UGC ad concept for The Shvet Salon, Vadodara 💇‍♀️
+
+Product: hair colour consultation at @theshvetsalon
+Problem it solves: not knowing whether a shade will suit your skin tone and face shape, so people never book.
+Built from the salon's own published client results. Framework: myth-flip hook → proof → CTA.
+
+Portfolio/spec concept, not an official ad by the brand.
+
+📩 @future_interns · task: AI-powered UGC ad scripts
+#UGC #UGCCreator #AdCreative #FutureInterns #VadodaraSalon</div>
+
+  <div class="box"><span class="lab">Portfolio caption · DS Conquest (Reel 2)</span><button class="copy">Copy</button>UGC ad concept for The Shvet Salon, Vadodara ✨
+
+Product: hair colour by founder Shveta Bhabhor at @theshvetsalon
+Problem it solves: trust. Clients can't tell a great colourist from an average one, so the ad stacks verifiable credentials from the salon's website.
+Framework: curiosity hook → authority stack → CTA.
+
+Portfolio/spec concept, not an official ad by the brand.
+
+📩 @future_interns · task: AI-powered UGC ad scripts
+#UGC #UGCCreator #AdCreative #FutureInterns #VadodaraSalon</div>
+ </div>
+</section>
+
+<section id="proof">
+ <div class="wrap">
+  <div class="num">08 · Proof of accuracy</div>
+  <h2>Every on-screen claim traces to the salon's own site</h2>
+  <table>
+   <tr><th style="width:36%">Shown in the video</th><th>Source</th><th style="width:15%">Status</th></tr>
+   <tr><td>Shade names (Teddy Bronde, Honey Glazed Bronde Melt, No Bleach Highlights, Classic Balayage, Signature Medium Layered Cut, Bold &amp; Fierce)</td><td>Text already printed on the salon's gallery images</td><td class="ok">Verified</td></tr>
+   <tr><td>“Planned around hair type, face shape, skin tone”</td><td>Hero copy on shvetsalon.com</td><td class="ok">Verified</td></tr>
+   <tr><td>Former L'Oréal India Technical Educator · 9+ years · Sydney</td><td>Founder section</td><td class="ok">Verified on site</td></tr>
+   <tr><td>18+ yrs · 22K+ students · 6K+ happy clients</td><td>Founder section &amp; “Why clients choose us”</td><td class="warn">Self-reported</td></tr>
+   <tr><td>PerfectU E-Magazine cover</td><td>Image hosted on shvetsalon.com</td><td class="warn">Ask owner for proof before paid use</td></tr>
+   <tr><td>Prices, discounts, “best in Vadodara”, guarantees</td><td>—</td><td class="ok">Intentionally absent</td></tr>
+  </table>
+  <div class="callout rose"><b>Permissions.</b> The client photos and credentials belong to The Shvet Salon. These videos are a concept shown to the salon for approval. Public posting needs the owner's written OK, and the salon-ready versions carry no third-party credit.</div>
+ </div>
+</section>
+
+<section id="results">
+ <div class="wrap">
+  <div class="num">09 · Performance</div>
+  <h2>Live results: pending</h2>
+  <p class="sub">No performance numbers are claimed here because the reels have not run yet. This table is filled with real Instagram Insights screenshots once they are live.</p>
+  <table>
+   <tr><th>Metric</th><th>Reel 1</th><th>Reel 2</th><th>Benchmark to beat</th></tr>
+   <tr><td>3-second view rate</td><td class="blank">— pending</td><td class="blank">— pending</td><td>≥ 30%</td></tr>
+   <tr><td>Average watch time</td><td class="blank">— pending</td><td class="blank">— pending</td><td>≥ 50% of length</td></tr>
+   <tr><td>Shares + saves</td><td class="blank">— pending</td><td class="blank">— pending</td><td>Rank vs. other posts</td></tr>
+   <tr><td>Profile visits / link taps</td><td class="blank">— pending</td><td class="blank">— pending</td><td>Trend up</td></tr>
+   <tr><td>Consult requests (salon-reported)</td><td class="blank">— pending</td><td class="blank">— pending</td><td>Any lift = win</td></tr>
+  </table>
+  <p class="sub" style="margin-top:12px;font-size:13px">Benchmarks are common short-form targets used as starting hypotheses, not guarantees.</p>
+ </div>
+</section>
+
+<section id="next">
+ <div class="wrap">
+  <div class="num">10 · Next steps &amp; what we need from the salon</div>
+  <h2>Make it ready for paid ads</h2>
+  <div class="grid g2">
+   <div class="card"><h3>We need from the salon</h3><ul class="tight">
+    <li>Written OK to use gallery photos and client faces in ads</li>
+    <li>2–3 real client video reviews (kit included)</li>
+    <li>Real bridal and men's grooming footage</li>
+    <li>Price ranges, current offer, WhatsApp number</li>
+    <li>Proof for the L'Oréal / PerfectU claims</li>
+    <li>Correct brand-name spelling</li></ul></div>
+   <div class="card"><h3>Proposed test plan</h3><ul class="tight">
+    <li><b>Week 1:</b> post both reels organically; record Insights</li>
+    <li><b>Week 2:</b> A/B the first 3 seconds with hooks A4-1 vs A4-6</li>
+    <li><b>Week 3:</b> run the winner as a Meta Reels ad with a Book Now button</li>
+    <li><b>Week 4:</b> retarget viewers with the “Stop Saving Inspo” cut</li></ul></div>
+  </div>
+ </div>
+</section>
+
+<footer>
+ <div class="wrap">Prepared by DS Conquest as portfolio work for the Future Interns programme · Not commissioned by, or affiliated with, The Shvet Salon · Source files, prompts and renderer: github.com/Dhruv-patel0506/FUTURE_PE_02</div>
+</footer>
+
+<script>
+document.querySelectorAll('button.copy').forEach(b=>b.addEventListener('click',async()=>{
+  const box=b.parentElement;
+  const text=[...box.childNodes].filter(n=>n!==b&&!(n.classList&&n.classList.contains('lab'))).map(n=>n.textContent).join('').trim();
+  try{await navigator.clipboard.writeText(text);b.textContent='Copied ✓'}catch(e){
+    const r=document.createRange();r.selectNodeContents(box);const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Selected — press Ctrl/⌘+C'}
+  setTimeout(()=>b.textContent='Copy',2200);
+}));
+</script>
+</body>
+</html>

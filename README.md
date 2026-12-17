@@ -27,6 +27,11 @@ brand_brief.md
 06 QA          → truth, authenticity, length, compliance audit
 ```
 
+## Proof of work: finished videos + case study
+- **2 finished Reels** (1080×1920) built from the salon's real published client results and credentials, rendered by the open renderer in [`video/`](video/) (JSON scene spec → MP4 in ~2 min). Portfolio and salon-ready cuts for each.
+- **Case study** ([`case_study/index.html`](case_study/index.html)): client, problem, audit, strategy, embedded videos, copy-paste captions, claim-by-claim proof, a performance table left honestly *pending* until the reels run, and next steps.
+- Media files (client photos, MP4s, PDF) are git-ignored because they belong to the salon; regenerate with `video/fetch_assets.sh`, `video/prep_assets.py` and `node video/render.mjs`.
+
 ## What's in the Content Pack (Shvet Salon)
 | File | Contents |
 |---|---|
@@ -63,6 +68,8 @@ prompts/        00–06 reusable prompt templates
 frameworks/     ad frameworks + hook archetypes
 brands/         _template/ and shvet-salon/ (brief + facts ledger)
 outputs/        generated content packs
+video/          reel renderer + JSON specs for the 2 Reels
+case_study/     shareable case-study page (index.html)
 tools/          render_prompt.py — fills a prompt template with a brand brief (no API keys)
 docs/           POSTING_GUIDE.md — how the 2 trial reels are posted
 ```

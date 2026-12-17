@@ -1,0 +1,20 @@
+{
+  "id": "reel1_real_shades",
+  "title": "Reel 1 — Same salon. Different people. Different shades.",
+  "fps": 30,
+  "duration": 25.5,
+  "scenes": [
+    {"type":"hook","start":0,"dur":3.4,"kicker":"Real results · The Shvet Salon","text":"That *Pinterest shade* won't look the same on *you.*","top":600,"size":112},
+    {"type":"text","start":3.4,"dur":2.2,"text":"Same salon.\n*Different people.*\nDifferent shades.","top":330,"size":100,"strip":["g3","g8","g11"],"stripTop":1150},
+    {"type":"shade","start":5.6,"dur":1.5,"img":"g3","label":"Teddy Bronde"},
+    {"type":"shade","start":7.1,"dur":1.5,"img":"g4","label":"Honey Glazed Bronde Melt"},
+    {"type":"shade","start":8.6,"dur":1.5,"img":"g6","label":"No Bleach Highlights"},
+    {"type":"shade","start":10.1,"dur":1.5,"img":"g8","label":"Classic Balayage"},
+    {"type":"shade","start":11.6,"dur":1.5,"img":"g7","label":"Signature Medium Layered Cut"},
+    {"type":"shade","start":13.1,"dur":1.5,"img":"g5","label":"Bold & Fierce"},
+    {"type":"shade","start":14.6,"dur":1.5,"img":"g9","label":"Rich Red Tones"},
+    {"type":"shade","start":16.1,"dur":1.5,"img":"g11","label":"Fashion Colour · Pink"},
+    {"type":"text","start":17.6,"dur":3.4,"kicker":"How they work","text":"Colour *planned around you.*\nHair type. Face shape.\nSkin tone.","top":560,"size":92},
+    {"type":"cta","start":21.0,"dur":4.5,"text":"Consult first.\n*Colour second.*","button":"Request a consult","url":"shvetsalon.com","address":"The Shvet Salon · Nizampura, Vadodara","footnote":"Results shown are from the salon's own gallery · Ad concept by DS Conquest"}
+  ]
+}

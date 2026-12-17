@@ -3,18 +3,18 @@
 **Rules we're following:** post on the **DS Conquest** Instagram account only · **Reels only (no feed posts)** · **2 posts total** · tag **@future_interns**.
 
 ## Which two to post
-| Post | Script | Why |
+| Post | File | Why |
 |---|---|---|
-| **Reel 1** | S1 "Planned Wrong" (hair colour) | Strongest scroll-stopper; pain-led; shows the PAS framework |
-| **Reel 2** | S2 "Ask Before You Book" (bridal) | Shows a different framework (checklist/education) + highest-intent audience |
+| **Reel 1** | `reel1_real_shades.mp4` (portfolio cut) | Real client results, myth-flip hook, shows the salon's range |
+| **Reel 2** | `reel2_educator.mp4` (portfolio cut) | Founder credentials + press feature = trust |
 
-Both are 🎙️ POV scripts: you never claim you personally had the service, so they're honest to film without a client. Full shot lists + no-salon-access fallbacks are in `outputs/shvet-salon/03_scripts.md`.
+Both are built from the salon's own published photos and credentials (see `video/`). Because the media belongs to the salon:
+1. **Send the salon the case study + videos first** and get their OK (a WhatsApp/DM "yes" is enough to start; written is better).
+2. Post the **portfolio cut** on DS Conquest (credits "Ad concept by DS Conquest"). Give the salon the **`_SALON` cut** to post on @theshvetsalon with the salon-voice captions from the case study.
+3. Scripts S1–S7 in `outputs/shvet-salon/03_scripts.md` remain the library for the next shoots (bridal, men's, grey coverage) once the salon supplies footage.
 
-## Film & edit (CapCut)
-1. Shoot vertical 1080×1920 near a window; speak the script lines, don't read them flat.
-2. CapCut → auto-captions → restyle to bold 2-line captions; add each `TEXT OVERLAY` from the script table.
-3. Add 1 soft beat + SFX cues listed in the script; export 1080p.
-4. Optional AI visuals: Runway / Pika for B-roll (swatch macros, hair swish). Label AI footage if used.
+## Make / edit the videos
+Renderer docs: `video/README.md`. Change text in `video/reels/*.json`, re-render in ~2 min, optionally refine in CapCut. Add licensed trending audio inside Instagram when you post.
 
 ## Post as Trial Reel (Instagram)
 Create Reel → on the final screen toggle **Trial** (shown first to non-followers) → share. Check Insights after ~24h; if it performs you can share it to followers.
@@ -35,23 +35,23 @@ Portfolio/spec concept, not an official ad by the brand.
 
 ## Caption template — Reel 2
 ```
-UGC ad concept for The Shvet Salon, Vadodara 👰
+UGC ad concept for The Shvet Salon, Vadodara ✨
 
-Product: bridal hair & makeup at @theshvetsalon
-Problem it solves: brides not knowing what to ask before booking — and ending up with a look that doesn't feel like them.
-Ad framework: 3-question checklist → CTA.
+Product: hair colour by founder Shveta Bhabhor at @theshvetsalon
+Problem it solves: trust. Clients can't tell a great colourist from an average one, so the ad stacks verifiable credentials from the salon's own website.
+Framework: curiosity hook → authority stack → CTA.
 
 Portfolio/spec concept, not an official ad by the brand.
 
 📩 Tagging @future_interns — task: AI-powered UGC ad scripts
-#UGC #UGCCreator #AdCreative #FutureInterns #BridalMakeupVadodara
+#UGC #UGCCreator #AdCreative #FutureInterns #VadodaraSalon
 ```
 
 ## Before you hit share
 - [ ] Spoken CTA matches on-screen CTA (`shvetsalon.com`)
 - [ ] No prices, discounts or "best in Vadodara" anywhere
 - [ ] "Portfolio/spec concept" disclosure is in the caption
-- [ ] Only your own/your consenting friends' faces; no salon photos reused without permission
+- [ ] The salon has OK'd use of its photos/credentials (the videos use the salon's real client results)
 - [ ] Tag `@future_interns` (and `@theshvetsalon` only if you're comfortable the brand is OK with being tagged — optional)
 - [ ] Cover frame has readable text
 
