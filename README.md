@@ -186,8 +186,13 @@ docs/         POSTING_GUIDE.md and media/how_it_works.mp4
 tools/        render_prompt.py: fills a prompt with a brand brief
 ```
 
-## Social sharing
-Two trial Reels from this pack are for the **DS Conquest** Instagram account (Reels only), tagging **@future_interns**. See [`docs/POSTING_GUIDE.md`](docs/POSTING_GUIDE.md).
+## Social sharing — live posts
+| Platform | Post |
+|---|---|
+| Instagram `@ds.conquest` | [Reel 1: "Same salon. Different people. Different shades."](https://www.instagram.com/reel/DhE3BVphIMI/) · [Reel 2: "Who's behind these results?"](https://www.instagram.com/reel/DhE3N2Ev5fC/) |
+| LinkedIn (Dhruv Patel) | Full write-up with the 42-second how-it-works reel, the 6-step workflow, lessons learned and proof links |
+
+Both Reels tag **@future_interns**, explain the product and the problem, and are labelled as portfolio/spec concepts. They were published as Reels-only posts (not to the feed). Posting notes: [`docs/POSTING_GUIDE.md`](docs/POSTING_GUIDE.md).
 
 ## Credits
 Fonts: Playfair Display and Montserrat (SIL OFL, see `video/fonts/`). Tools: [CapCut](https://www.capcut.com) · [Runway](https://runwayml.com) · [Pika](https://pika.art).
