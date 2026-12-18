@@ -9,6 +9,33 @@ Built a prompt system that generates high-converting UGC ad content, the same wa
   <sub>▶ <a href="docs/media/how_it_works.mp4"><b>Watch the 42-second how-it-works reel</b></a> — the 6 steps below, in video form.</sub>
 </p>
 
+## Example outputs — the two finished Reels
+
+Both Reels were built with this repo's prompts and renderer from the salon's own published results and credentials, and are live on Instagram `@ds.conquest` (tagging @future_interns).
+
+<table align="center">
+<tr>
+<td align="center" width="50%">
+<a href="examples/reel1_real_shades.mp4"><img src="examples/reel1_real_shades.gif" alt="Reel 1: Same salon. Different people. Different shades." width="240"></a><br>
+<b>Reel 1 — "Same salon. Different people. Different shades."</b><br>
+Real shade results · 25 s<br>
+<a href="examples/reel1_real_shades.mp4">MP4</a> · <a href="https://www.instagram.com/reel/DhE3BVphIMI/">Live on Instagram</a>
+</td>
+<td align="center" width="50%">
+<a href="examples/reel2_educator.mp4"><img src="examples/reel2_educator.gif" alt="Reel 2: Who's behind these results?" width="240"></a><br>
+<b>Reel 2 — "Who's behind these results?"</b><br>
+Founder credentials · 28 s<br>
+<a href="examples/reel2_educator.mp4">MP4</a> · <a href="https://www.instagram.com/reel/DhE3N2Ev5fC/">Live on Instagram</a>
+</td>
+</tr>
+</table>
+
+Each Reel is built from the facts in [`facts_ledger.md`](brands/shvet-salon/facts_ledger.md) and the hooks and scripts in [`outputs/shvet-salon/`](outputs/shvet-salon/). The scene specs are in [`video/reels/`](video/reels/). Previews above are shortened GIFs; the MP4s are the full Reels.
+
+> The photos in these Reels are the salon's own published images. They are shown here as portfolio work, and the salon has not confirmed approval for this use. If it asks, they will be taken down.
+
+---
+
 > Portfolio/spec work for the Future Interns task. Not commissioned by or affiliated with The Shvet Salon. Every brand fact comes from the salon's public website and is audited in [`brands/shvet-salon/facts_ledger.md`](brands/shvet-salon/facts_ledger.md).
 
 ---
@@ -18,12 +45,30 @@ Built a prompt system that generates high-converting UGC ad content, the same wa
 | | |
 |---|---|
 | **Problem** | Great salon work, but no scroll-stopping short-form ads: people fear bad colour ("will this suit me?"), and can't tell a great colourist from an average one. |
-| **System** | 7 reusable prompts: brief → strategy → hooks → script → platform → captions → QA |
+| **System** | 9 reusable prompts: (interview) → brief → strategy → hooks → script → platform → captions → QA, plus a repurpose-real-UGC prompt |
 | **Output for the salon** | 7 angles · **42 hooks** · **7 UGC scripts** · IG / Meta / Shorts versions · captions & CTAs · **2 finished Reels** · case study |
 | **Rule that matters** | **Truth-first:** no invented prices, offers or reviews. Unknowns are listed as "needed". |
 | **Reusable?** | Yes. Swap the brand brief, rerun the same prompts. |
 
 **Quick links:** [Content pack](outputs/shvet-salon/) · [Scripts](outputs/shvet-salon/03_scripts.md) · [Hooks](outputs/shvet-salon/02_hooks.md) · [Captions](outputs/shvet-salon/05_ctas_captions.md) · [QA report](outputs/shvet-salon/06_qa_report.md) · [Reel renderer](video/) · [Case-study source](case_study/index.html) · [Posting guide](docs/POSTING_GUIDE.md)
+
+---
+
+## Submission requirements checklist
+
+| Requirement from the brief | Where it is |
+|---|---|
+| Multiple **hooks** | [42 hooks](outputs/shvet-salon/02_hooks.md) across 7 angles |
+| **Ad scripts** (authentic UGC tone) | [7 scripts](outputs/shvet-salon/03_scripts.md), 15–30 s, shot tables + fallbacks |
+| Clear **CTAs** | [CTA bank](outputs/shvet-salon/05_ctas_captions.md), one CTA per script |
+| Optional **captions** | [Captions, hashtags, replies, DMs](outputs/shvet-salon/05_ctas_captions.md) |
+| **Platform-specific** content | [Reel / Meta ad / YouTube Short](outputs/shvet-salon/04_platform_versions.md) |
+| **Reusable prompt structure** | [Prompts 00–08](prompts/) + [usage guide](prompts/README.md) (website, fresh start, other people's UGC) |
+| Public repo: structured prompts, generated outputs, documentation | this repo: `prompts/`, `outputs/`, `README.md`, [`docs/`](docs/) |
+| Tools (CapCut / Runway / Pika) | [Software table](#which-software-what-we-used-and-what-you-can-try): what was and wasn't used, stated honestly |
+| **Instagram posts** tagging @future_interns | [Reel 1](https://www.instagram.com/reel/DhE3BVphIMI/) · [Reel 2](https://www.instagram.com/reel/DhE3N2Ev5fC/) on `@ds.conquest`, Reels only |
+| Explain product and problem solved | Instagram captions + [case study](case_study/index.html) + [At a glance](#at-a-glance) |
+| LinkedIn share with experience and proof | [LinkedIn post](https://www.linkedin.com/feed/update/urn:li:ugcPost:7539542760719155201/) |
 
 ---
 
@@ -100,7 +145,7 @@ Turn the script's table into a video. The table columns map straight to the edit
 
 | Tool | Role in the workflow | Used for this project's files? |
 |---|---|---|
-| **Claude** (any chat AI works) | Runs prompts 00–06: strategy, hooks, scripts, QA | ✅ Yes, for every pack file |
+| **Claude** (any chat AI works) | Runs prompts 00–08: interview, strategy, hooks, scripts, QA | ✅ Yes, for every pack file |
 | **Open renderer** (Playwright + ffmpeg, in [`video/`](video/)) | Turns a JSON scene spec + the brand's own photos into a 1080×1920 MP4 in ~2 min | ✅ Yes, for both salon Reels and the how-it-works reel |
 | **[CapCut](https://www.capcut.com)** | Manual edit: cuts, captions, overlays, audio | ⬜ Not used for these files. Recipe below |
 | **[Runway](https://runwayml.com)** | AI text-to-video / image-to-video b-roll | ⬜ Not used. Needs your own Runway account. Prompts below |
@@ -146,7 +191,7 @@ Drop the clips into CapCut (Route B) at the matching **TIME** rows.
 ## The pipeline
 
 ```
-brand_brief.md ─▶ 01 Strategy ─▶ 02 Hooks ─▶ 03 Script ─▶ 04 Platform ─▶ 05 CTA + Caption ─▶ 06 QA ─▶ video
+[07 interview, if no brief] ─▶ brand_brief.md ─▶ 01 Strategy ─▶ 02 Hooks ─▶ 03 Script ─▶ 04 Platform ─▶ 05 CTA + Caption ─▶ 06 QA ─▶ video
      (facts)       (7 angles)    (42 hooks)   (7 scripts)   (Reel/Ad/Short)  (captions, DMs)   (truth)   (CapCut / Runway / Pika / renderer)
 ```
 
@@ -162,9 +207,11 @@ brand_brief.md ─▶ 01 Strategy ─▶ 02 Hooks ─▶ 03 Script ─▶ 04 Pla
 | [`06_qa_report.md`](outputs/shvet-salon/06_qa_report.md) | Claim-by-claim audit + owner clarification list |
 | [`07_client_ugc_brief.md`](outputs/shvet-salon/07_client_ugc_brief.md) | Interview kit to collect **real** client testimonials |
 
-**Finished videos and case study:** two Reels built from the salon's own published results and credentials (portfolio and salon-ready cuts) plus a case study ([`case_study/index.html`](case_study/index.html)). The salon's photos and the rendered Reels stay out of this repo because they belong to the salon. Regenerate them locally with the commands in Route A. Live performance numbers are marked *pending* in the case study until the Reels are posted.
+**Finished videos and case study:** two Reels built from the salon's own published results and credentials (portfolio and salon-ready cuts) plus a case study ([`case_study/index.html`](case_study/index.html)). The two portfolio Reels are in [`examples/`](examples/). The salon-branded cuts, source photos and the case-study PDF stay out of the repo; regenerate them locally with the commands in Route A. Live performance numbers are marked *pending* in the case study until the Reels have gathered data.
 
 ## Reuse for a new brand (10 minutes)
+> Full guide, including **starting from nothing** (prompt 07) and **turning other people's real UGC into ads** (prompt 08): [`prompts/README.md`](prompts/README.md).
+
 1. Copy `brands/_template/` → `brands/<new-brand>/` and fill the brief from the brand's real site.
 2. Render any prompt with your brief filled in (no API keys needed):
    ```bash
@@ -176,7 +223,8 @@ brand_brief.md ─▶ 01 Strategy ─▶ 02 Hooks ─▶ 03 Script ─▶ 04 Pla
 
 ## Repo map
 ```
-prompts/      00–06 reusable prompt templates
+prompts/      00–08 reusable prompt templates + README (how to use them, 3 paths)
+examples/     the two finished Reels (MP4 + GIF preview)
 frameworks/   ad frameworks + 10 hook archetypes
 brands/       _template/ and shvet-salon/ (brief + facts ledger)
 outputs/      generated content packs
