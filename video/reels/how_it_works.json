@@ -1,0 +1,20 @@
+{
+  "id": "how_it_works",
+  "title": "How we made a UGC reel with prompts, step by step",
+  "fps": 30,
+  "duration": 42.5,
+  "scenes": [
+    {"type":"text","start":0,"dur":3.6,"kicker":"Prompt system · step by step","text":"Make a *UGC reel* with AI in *6 steps*","top":560,"size":112},
+    {"type":"step","start":3.6,"dur":4.8,"n":1,"total":6,"title":"Start with *real facts*","tool":"BRAND BRIEF · you fill it in","file":"brand_brief.md","code":"## Offer\n- Services: hair colour,\n  styling, bridal, men's\n- Prices: UNKNOWN\n- Reviews: UNKNOWN\n- CTA: request appointment","output":"17 verified claims","outputSub":"Unknown = never claimed in the ads","outAt":3.0},
+    {"type":"step","start":8.4,"dur":4.8,"n":2,"total":6,"title":"Map the *angles*","tool":"PROMPT 01 · Claude","file":"01_strategy_angles.md","code":"TASK: Produce an ANGLE MAP\nof 6-8 angles. For each:\npersona, core pain, objection,\nframework, funnel stage.","output":"7 angles","outputSub":"One person · one pain · one promise","outAt":3.0},
+    {"type":"step","start":13.2,"dur":4.8,"n":3,"total":6,"title":"Write the *hooks*","tool":"PROMPT 02 · Claude","file":"02_hook_generator.md","code":"Generate 10 hooks per angle.\nMix 10 archetypes. Max 12\nwords. Never open with\n\"Hey guys\" or the brand name.","output":"42 hooks","outputSub":"Test only the first 3 seconds","outAt":3.0},
+    {"type":"step","start":18.0,"dur":4.8,"n":4,"total":6,"title":"Script the *reel*","tool":"PROMPT 03 · Claude","file":"03_script_generator.md","code":"TIME | VISUAL | SPOKEN | OVERLAY\n0-3s | close-up | hook | text\n...\nExactly ONE CTA.","output":"7 scripts","outputSub":"15-30 s · shootable on a phone","outAt":3.0},
+    {"type":"step","start":22.8,"dur":4.8,"n":5,"total":6,"title":"*Audit* every claim","tool":"PROMPT 06 · Claude","file":"06_qa_checklist.md","code":"Audit the pack vs the brief.\nFlag any invented price,\nreview or award.\nOutput corrected versions.","output":"Claims traced ✓","outputSub":"Nothing invented · risks listed","outAt":3.0},
+    {"type":"step","start":27.6,"dur":4.8,"n":6,"total":6,"title":"*Build* the video","tool":"CapCut · Runway · Pika · or our renderer","file":"reels/reel1.json","code":"{ \"type\": \"shade\",\n  \"img\": \"g3\",\n  \"label\": \"Teddy Bronde\" }\n// edit text, re-render ~2 min","output":"2 finished Reels","outputSub":"1080x1920 · captions burned in","outAt":3.0},
+    {"type":"tools","start":32.4,"dur":5.4,"title":"Tools: *used* vs *try next*","groups":[
+      {"label":"USED IN THIS PROJECT","items":[["Claude","wrote every prompt output"],["Playwright + ffmpeg","rendered these Reels"]]},
+      {"label":"TRY NEXT (documented in README)","items":[["CapCut","captions, cuts, audio"],["Runway","AI b-roll, 9:16"],["Pika","AI b-roll & effects"]]}
+    ]},
+    {"type":"endcard","start":37.8,"dur":4.7,"text":"Swap the brief.\n*Rerun.* New reels.","sub":"Copy the prompts, follow the 6 steps,\nmake a UGC reel for any local brand.","url":"github.com/Dhruv-patel0506/FUTURE_PE_02","footnote":"Prompt system by DS Conquest · Future Interns task"}
+  ]
+}

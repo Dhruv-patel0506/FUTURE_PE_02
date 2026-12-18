@@ -16,6 +16,7 @@ Needs Node + Playwright, ffmpeg, Python Pillow. Fonts (Playfair Display, Montser
 | `reels/reel1_real_shades.json` | Reel 1, portfolio cut (credits DS Conquest in the end card) |
 | `reels/reel1_real_shades_SALON.json` | Reel 1, salon-ready cut (no third-party credit) |
 | `reels/reel2_educator.json` / `_SALON.json` | Reel 2, same two cuts |
+| `reels/how_it_works.json` | The 42 s step-by-step tutorial reel used in the main README (no client photos) |
 
 Scene types: `hook`, `text`, `shade`, `stats`, `founder`, `press`, `flash`, `cta`. Edit text/timings in the JSON and re-render. `*word*` marks gold accent text.
 
